@@ -1,0 +1,5 @@
+build/
+pycomp
+pycomp.exe
+*.class
+*.j
